@@ -1,0 +1,6 @@
+/* Global fixes, unlayered so they apply on every page.
+   1. The hidden attribute must always hide (page CSS set display on some popups and overrode it).
+   2. The About CTA heading and copy must stay readable on its background. */
+[hidden] { display: none !important; }
+.cta h2 { color: #ffffff !important; }
+.cta p { color: rgba(255, 255, 255, 0.92) !important; }

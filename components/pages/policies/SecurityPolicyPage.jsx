@@ -1,0 +1,28 @@
+/* Security Policy (converted from the rendered page). The site footer is added by the route. */
+export default function SecurityPolicyPage() {
+  return (
+    <>
+      
+      <main>
+      <section className="pv-hero"><div className="w"><div>
+      <nav className="pv-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>Security Policy</b></nav>
+      <h1>Security Policy</h1>
+      <p className="pv-lede">At CodeRegime Technologies, we strive to provide reliable and efficient support so our clients have the best experience. Our support policy is designed to address your concerns promptly and professionally.</p>
+      <div className="pv-gl"><span>💬 4 support channels</span><span>📦 3 months of post-purchase support</span><span>🕙 Mon–Sat, 10 am – 8 pm IST</span></div></div>
+      <svg className="pv-shield" viewBox="0 0 300 340" aria-hidden="true"><defs><linearGradient id="sg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#4285F4"></stop><stop offset="1" stopColor="#34A853"></stop></linearGradient></defs><ellipse cx="150" cy="312" rx="110" ry="22" fill="none" stroke="#FBBC05" strokeOpacity=".7" strokeWidth="2"></ellipse><path d="M70 40h160a30 30 0 0 1 30 30v100a30 30 0 0 1-30 30h-90l-50 40v-40H70a30 30 0 0 1-30-30V70a30 30 0 0 1 30-30z" fill="url(#sg1)" fillOpacity=".2" stroke="url(#sg1)" strokeWidth="3"></path><g style={{"fill": "var(--hd)"}}><circle cx="105" cy="120" r="11"></circle><circle cx="150" cy="120" r="11"></circle><circle cx="195" cy="120" r="11"></circle></g><path d="M190 232h60a24 24 0 0 1 24 24v6a24 24 0 0 1-24 24h-8v26l-34-26h-18a24 24 0 0 1-24-24v-6a24 24 0 0 1 24-24z" fill="#FBBC05" fillOpacity=".25" stroke="#FBBC05" strokeWidth="3"></path></svg>
+      </div></section>
+      <div className="w pv"><aside className="pv-toc" aria-label="On this page"><b>On this page</b><a href="#channels" className="on"><span>💬</span>Support Channels</a><a href="#post" className=""><span>📦</span>Post-Purchase</a><a href="#hours" className=""><span>🕙</span>Working Hours</a><a href="#liability" className=""><span>🛠️</span>Customizations</a><a href="#guidance" className=""><span>🧭</span>Guidance</a><a href="#contact" className=""><span>✉️</span>Contact Us</a></aside>
+      <div>
+      <article className="pv-c" id="channels"><h2><span className="pv-i">💬</span>Multiple Support Channels</h2><p style={{"marginBottom": "18px"}}>Choose the most convenient way to reach us for quick assistance.</p><div className="pv-ch"><div><span>🗨️</span>Live chat</div><div><span>📞</span>Skype</div><div><span>🟢</span>WhatsApp</div><div><span>📧</span>Email</div></div></article>
+      <article className="pv-c c4" id="post"><h2><span className="pv-i">📦</span>Post-Purchase Assistance</h2><div className="pv-two"><div><div className="pv-big">3 months</div><p>of extended support for every client after purchase.</p></div><p>During this period, our team is available to address your queries and resolve any technical issues related to the product.</p></div></article>
+      <article className="pv-c c3" id="hours"><h2><span className="pv-i">🕙</span>Working Hours</h2><div className="pv-two"><div><div className="pv-big">Mon – Sat</div><p>10 am to 8 pm IST</p></div><p>Our team operates during Indian Standard Time (IST). If you reach out outside our working hours, we will respond promptly on the next working day.</p></div></article>
+      <div className="pv-g3 pv-g2">
+      <article className="pv-c c2" id="liability"><h2><span className="pv-i">🛠️</span>Customizations and Liability</h2><p>Once the source code of the product is modified by your development team, CodeRegime Technologies is not responsible for any errors or issues that may occur. We recommend testing the product thoroughly before making custom changes.</p></article>
+      <article className="pv-c" id="guidance"><h2><span className="pv-i">🧭</span>Professional Guidance</h2><p>Our technical team is fully equipped to address technical issues, answer your queries, and guide you on product usage so you can reach your goals efficiently.</p></article></div>
+      <article className="pv-c c4 pv-ct" id="contact"><h2><span className="pv-i">✉️</span>Contact Us</h2><p style={{"marginBottom": "22px"}}>Our team is here to assist. Contact us anytime through your preferred channel, and our support team will help you as soon as possible.</p>
+      <div className="pv-ctg"><form className="pv-f" id="cf"><div className="r"><div><label htmlFor="n">Your Name</label><input id="n" required="" /></div><div><label htmlFor="e">Email Address</label><input id="e" type="email" required="" /></div></div><div><label htmlFor="p">Phone Number <small>(optional)</small></label><input id="p" type="tel" /></div><div><label htmlFor="m">Message</label><textarea id="m" required=""></textarea></div><button className="btn p" type="submit">Leave us a Message →</button><div className="pv-st" id="st" role="status"></div></form>
+      <div><div className="pv-row" style={{"borderTop": "0", "paddingTop": "0"}}><span className="pv-i" style={{"width": "40px", "height": "40px", "fontSize": "18px"}}>📧</span><div><b>Email</b><a href="mailto:sales@coderegimetechnologies.com">sales@coderegimetechnologies.com</a></div></div><div className="pv-row"><span className="pv-i" style={{"width": "40px", "height": "40px", "fontSize": "18px"}}>📞</span><div><b>Phone</b><a href="tel:+918072218602">+91-8072218602</a></div></div><div className="pv-row"><span className="pv-i" style={{"width": "40px", "height": "40px", "fontSize": "18px"}}>🕙</span><div><b>Assistance hours</b>Monday – Saturday, 10 am to 8 pm IST</div></div></div></div></article>
+      </div></div></main>
+    </>
+  );
+}

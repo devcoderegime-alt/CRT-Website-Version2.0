@@ -1,0 +1,7 @@
+export default function WhyChooseUs() {
+  return (
+    <section><div className="w"><div className="head rv"><span className="eyebrow">Why Choose Us</span><h2>Why Choose a Professional <span>Software Development Company</span></h2><p>Choosing the right software development partner can play a critical role in helping businesses improve efficiency, scale operations, and achieve their technology goals.</p></div>
+    <div className="grid"><article className="card svc rv"><div className="ic">🎓</div><h3>Specialized Expertise</h3><p>Work with a professional IT software development company that brings specialized expertise to your project.</p></article><article className="card svc rv"><div className="ic">⚡</div><h3>Modern Technologies</h3><p>Access modern technologies that help you improve efficiency and scale operations.</p></article><article className="card svc rv"><div className="ic">🎯</div><h3>Tailored Solutions</h3><p>Solutions designed to address your specific business requirements.</p></article></div>
+    <p style={{"textAlign": "center", "margin": "30px auto 0", "maxWidth": "780px"}}>Code Regime Technologies delivers <a className="more" href="https://www.coderegimetechnologies.com/mobile-app-development/">customized software solutions</a> built around your business objectives. We focus on developing secure, scalable, and reliable applications that streamline processes, enhance customer experiences, and support sustainable business growth.</p></div></section>
+  );
+}
