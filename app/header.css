@@ -7,7 +7,7 @@
 .site-header{position: fixed; inset: 0px 0px auto; z-index: 50; padding-top: env(safe-area-inset-top,0px); transition: 0.3s;}
 .site-header .nav{display: flex; align-items: center; justify-content: space-between; height: 72px;}
 .site-header .logo{display: inline-flex;}
-.site-header .logo img{height: 46px; width: auto; display: block;}
+.site-header .logo img{height: 43px; width: auto; display: block;}
 .site-header nav ul{display: flex; gap: 4px; list-style: none; margin: 0px; padding: 0px;}
 .site-header nav li{position: relative;}
 .site-header nav li > a{display: block; padding: 8px 13px; font-size: 14px; font-weight: 500; border-radius: 99px; position: relative;}
@@ -232,3 +232,22 @@
 .site-header .dic { width: 32px !important; height: 32px !important; flex: 0 0 32px !important; font-size: 16px !important; }
 .site-header .di b { font-size: 12.5px !important; line-height: 1.25 !important; }
 .site-header .di small { font-size: 11px !important; line-height: 1.35 !important; }
+
+/* Services and Products popups: the coloured card style, at a size that fits the screen. */
+.site-header .dd { width: min(520px, 92vw) !important; }
+.site-header .di {
+  background: color-mix(in srgb, var(--c) 18%, transparent) !important;
+  border: 1px solid color-mix(in srgb, var(--c) 40%, transparent) !important;
+  border-radius: 14px !important;
+  padding: 9px 10px !important;
+}
+.site-header .di:hover { background: color-mix(in srgb, var(--c) 30%, transparent) !important; }
+.site-header .dic {
+  background: color-mix(in srgb, var(--c) 35%, #ffffff) !important;
+  border: 1px solid var(--c) !important;
+  border-radius: 10px !important;
+}
+.site-header .di b { color: #0b1230 !important; }
+.site-header .di small { color: #2b3559 !important; }
+[data-theme="dark"] .site-header .di b, :root:not([data-theme="light"]) .site-header .di b { color: #ffffff !important; }
+[data-theme="dark"] .site-header .di small, :root:not([data-theme="light"]) .site-header .di small { color: #d6dcf2 !important; }
