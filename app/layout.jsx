@@ -34,7 +34,7 @@ const SITE_URL = "https://www.coderegimetechnologies.com";
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Code Regime Technologies – Custom Software, Mobile App & Clone Script Development",
+    default: "Code Regime - Software & Clone Script Development Company",
     template: "%s",
   },
   description:
