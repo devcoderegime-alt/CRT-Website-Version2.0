@@ -4,3 +4,11 @@
 [hidden] { display: none !important; }
 .cta h2 { color: #ffffff !important; }
 .cta p { color: rgba(255, 255, 255, 0.92) !important; }
+
+/* Footer: no decorative line above the footer, on any page. */
+.site-footer::before, .site-footer::after { content: none !important; display: none !important; }
+
+/* Clickable links change colour on hover. Footer links stay white and are underlined instead. */
+a:not(.btn):hover { color: #4285f4; }
+.site-footer a:hover, .site-footer a:not(.btn):hover { color: #ffffff !important; text-decoration: underline; }
+.btn:hover { opacity: 0.92; }

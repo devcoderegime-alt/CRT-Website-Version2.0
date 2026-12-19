@@ -222,3 +222,13 @@
 .site-header .nav, .site-header nav, .site-header nav ul, .site-header nav li { overflow: visible !important; }
 .site-header .dd { background: #ffffff !important; opacity: 1 !important; z-index: 1001; max-height: calc(100vh - 110px); overflow-y: auto; }
 [data-theme="dark"] .site-header .dd, :root:not([data-theme="light"]) .site-header .dd { background: #111630 !important; }
+
+/* Smaller Services and Products popups: fits the screen without dominating the page. */
+.site-header .dd { width: min(460px, 92vw) !important; max-height: min(70vh, 560px); padding: 10px !important; border-radius: 16px !important; }
+.site-header .ddh { padding: 0 4px 8px !important; margin-bottom: 6px !important; }
+.site-header .ddh b { font-size: 14px !important; }
+.site-header .ddg { gap: 6px !important; }
+.site-header .di { padding: 8px !important; gap: 8px !important; border-radius: 12px !important; }
+.site-header .dic { width: 32px !important; height: 32px !important; flex: 0 0 32px !important; font-size: 16px !important; }
+.site-header .di b { font-size: 12.5px !important; line-height: 1.25 !important; }
+.site-header .di small { font-size: 11px !important; line-height: 1.35 !important; }
