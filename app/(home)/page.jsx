@@ -15,7 +15,7 @@ import Faq from "@/components/sections/Faq";
 import CtaBanner from "@/components/sections/CtaBanner";
 
 export const metadata = {
-  alternates: { canonical: "/" },
+  alternates: { canonical: "https://www.coderegimetechnologies.com/" },
 };
 
 export default function HomePage() {

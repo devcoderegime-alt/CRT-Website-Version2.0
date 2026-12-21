@@ -1,4 +1,5 @@
 import localFont from "next/font/local";
+import Script from "next/script";
 import "./global-fixes.css";
 import "./header.css";
 import "./footer.css";
@@ -32,18 +33,36 @@ const sora = localFont({
 const SITE_URL = "https://www.coderegimetechnologies.com";
 
 export const metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL("https://www.coderegimetechnologies.com"),
   title: {
     default: "Code Regime - Software & Clone Script Development Company",
     template: "%s",
   },
   description:
     "Code Regime Technologies builds custom web and mobile apps and ready-to-launch clone scripts for businesses worldwide. Book a free demo.",
+  authors: [{ name: "Code Regime Technologies" }],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
+  },
+  verification: { google: "F9ChspXjGBMY03tVCkvfAMEx76-TVhvKgdg2YrlFWUw" },
   openGraph: {
     type: "website",
     siteName: "Code Regime Technologies",
+    url: "https://www.coderegimetechnologies.com/",
+    title: "Code Regime - Software & Clone Script Development Company",
+    description: "Code Regime Technologies builds custom web and mobile apps and ready-to-launch clone scripts for businesses worldwide. Book a free demo.",
+    images: [{ url: "https://www.coderegimetechnologies.com/images/color-logo.png", alt: "Code Regime Technologies Logo" }],
   },
-  robots: { index: true, follow: true },
+  twitter: {
+    card: "summary_large_image",
+    site: "@RegimeCode",
+    creator: "@RegimeCode",
+    title: "Code Regime - Software & Clone Script Development Company",
+    description: "Code Regime Technologies builds custom web and mobile apps and ready-to-launch clone scripts for businesses worldwide. Book a free demo.",
+    images: [{ url: "https://www.coderegimetechnologies.com/images/color-logo.png", alt: "Code Regime Technologies Logo" }],
+  },
 };
 
 export const viewport = {
@@ -63,6 +82,7 @@ export default function RootLayout({ children }) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body>
+        <Script id="gtm" strategy="afterInteractive">{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-W396DGWQ');`}</Script>
         <SiteHeader />
         {children}
         <Footer />
