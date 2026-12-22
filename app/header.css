@@ -7,7 +7,7 @@
 .site-header{position: fixed; inset: 0px 0px auto; z-index: 50; padding-top: env(safe-area-inset-top,0px); transition: 0.3s;}
 .site-header .nav{display: flex; align-items: center; justify-content: space-between; height: 72px;}
 .site-header .logo{display: inline-flex;}
-.site-header .logo img{height: 41px; width: auto; display: block;}
+.site-header .logo img{height: 46px; width: auto; display: block;}
 .site-header nav ul{display: flex; gap: 4px; list-style: none; margin: 0px; padding: 0px;}
 .site-header nav li{position: relative;}
 .site-header nav li > a{display: block; padding: 8px 13px; font-size: 14px; font-weight: 500; border-radius: 99px; position: relative;}

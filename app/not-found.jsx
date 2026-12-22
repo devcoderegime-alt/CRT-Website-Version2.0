@@ -1,16 +1,18 @@
-import Link from "next/link";
+import Script from "next/script";
+import NotFoundPage from "@/components/pages/notfound/NotFoundPage";
+
+export const metadata = {
+  title: "Page Not Found | Code Regime Technologies",
+  description: "The page you are looking for does not exist. Browse our services, products and portfolio instead.",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (
-    <main className="w" style={{ minHeight: "70vh", display: "grid", placeItems: "center", textAlign: "center", paddingTop: 140 }}>
-      <div>
-        <p className="eyebrow">404</p>
-        <h1 style={{ fontSize: "clamp(32px, 5vw, 52px)", margin: "12px 0 16px" }}>Page not found</h1>
-        <p>The page you are looking for does not exist or has moved.</p>
-        <p style={{ marginTop: 24 }}>
-          <Link className="btn p" href="/">Back to home →</Link>
-        </p>
-      </div>
-    </main>
+    <>
+      <link rel="stylesheet" href="/legacy/notfound.css" precedence="default" />
+      <NotFoundPage />
+      <Script src="/legacy/notfound.js" strategy="afterInteractive" />
+    </>
   );
 }
