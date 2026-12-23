@@ -38,7 +38,7 @@ const tag=t=>`<span>${IC[t]?`<img src="${IC[t]}" alt="">`:""}${t}</span>`;
 h("exp",EX.map((e,i)=>`<article class="hx-c" style="--c:${DC[i%4]}"><div class="hx-ic">${e[0]}</div><h3>${e[1]}</h3><p>${e[2]}</p><div class="hd-tags">${[...e[3],...e[4]].map(tag).join("")}</div></article>`).join(""));
 // PROCESS: vertical stepper
 const ST=[["Share Your Requirements","Tell us about your project, tech stack and the kind of developer you need. We'll take it from there."],["We Match the Best Fit","Within 24–48 hours we shortlist vetted developers matched to your exact needs. Interview and approve."],["Start Building","Your developer joins your team and starts delivering. Scale up or pivot anytime, with zero friction."]];
-const hs=$("steps");hs.insertAdjacentHTML("beforeend",ST.map((s,i)=>`<article class="hs-st" style="--c:${DC[i]}"><span class="n">${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join(""));
+const hs=$("steps");
 function stepProg(){const r=hs.getBoundingClientRect(),vh=innerHeight;let p=(vh*.7-r.top)/r.height;p=Math.max(0,Math.min(1,p));hs.style.setProperty("--p",p);const n=Math.round(p*(ST.length-1));[...hs.querySelectorAll(".hs-st")].forEach((el,i)=>el.classList.toggle("on",i<=n))}
 hs.querySelectorAll(".hs-line").forEach(l=>l.querySelector("i"));addEventListener("scroll",stepProg,{passive:true});stepProg();
 // ENGAGEMENT: toggle + hour bars
