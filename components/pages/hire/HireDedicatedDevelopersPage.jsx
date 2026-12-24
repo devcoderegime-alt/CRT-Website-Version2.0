@@ -4,18 +4,18 @@ export default function HireDedicatedDevelopersPage() {
     <>
       <main id="home">
       <section className="hero"><div className="w"><div>
-      <div className="cr-bc" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Hire Developers</span></div>
-      <span className="tag">HIRE DEDICATED DEVELOPERS</span>
-      <h1 className="h1s mc">Hire Dedicated <span className="fut">Developers</span></h1>
-      <p className="sub">Scale your team with vetted, senior developers who integrate seamlessly into your workflow.</p>
-      <p>Flexible engagement: hourly, part-time or full-time.</p>
-      <div className="btns" style={{"marginTop": "26px"}}><a className="btn p" href="#hire-form">Get a Free Consultation →</a><a className="btn o" href="/portfolio">View Our Portfolio</a></div></div>
-      <div className="hd-hero" aria-hidden="true">
-      <div className="hd-card hc1"><div className="hd-av" style={{"--c": "#4285F4"}}>FE</div><div><b>Frontend Developer</b><small>React · Next.js · TypeScript</small></div><i className="hd-dot"></i></div>
-      <div className="hd-card hc2"><div className="hd-av" style={{"--c": "#34A853"}}>BE</div><div><b>Backend Developer</b><small>Node.js · Python · Laravel</small></div><i className="hd-dot"></i></div>
-      <div className="hd-card hc3"><div className="hd-av" style={{"--c": "#EA4335"}}>MA</div><div><b>Mobile Developer</b><small>Flutter · Swift · Kotlin</small></div><i className="hd-dot"></i></div>
-      <div className="hd-pulse"><span>Available now</span></div>
-      </div></div></section>
+    <div className="cr-bc" aria-label="Breadcrumb"><a href="https://www.coderegimetechnologies.com/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Hire Developers</span></div>
+    <span className="tag">HIRE DEDICATED DEVELOPERS</span>
+    <h1 className="h1s mc">Hire Dedicated <span className="fut">Developers</span></h1>
+    <p className="sub">Scale your team with vetted, senior developers who integrate seamlessly into your workflow.</p>
+    <p>Flexible engagement: hourly, part-time or full-time.</p>
+    <div className="btns" style={{"marginTop": "26px"}}><a className="btn p" href="#hire-form">Get a Free Consultation →</a><a className="btn o" href="https://www.coderegimetechnologies.com/Portfolio/">View Our Portfolio</a></div></div>
+    <div className="hd-hero" aria-hidden="true">
+    <div className="hd-card hc1"><div className="hd-av" style={{"--c": "#4285F4"}}>FE</div><div><b>Frontend Developer</b><small>React · Next.js · TypeScript</small></div><i className="hd-dot"></i></div>
+    <div className="hd-card hc2"><div className="hd-av" style={{"--c": "#34A853"}}>BE</div><div><b>Backend Developer</b><small>Node.js · Python · Laravel</small></div><i className="hd-dot"></i></div>
+    <div className="hd-card hc3"><div className="hd-av" style={{"--c": "#EA4335"}}>MA</div><div><b>Mobile Developer</b><small>Flutter · Swift · Kotlin</small></div><i className="hd-dot"></i></div>
+    <div className="hd-pulse"><span>Available now</span></div>
+    </div></div></section>
       <div className="w"><div className="card stats rv" id="stats"><div><span className="ic">🚀</span><span><strong data-n="50" data-s="+">50+</strong>Projects Delivered</span></div><div><span className="ic">🌍</span><span><strong data-n="30" data-s="+">30+</strong>Happy Clients</span></div><div><span className="ic">🏆</span><span><strong data-n="6" data-s="+">6+</strong>Years Experience</span></div><div><span className="ic">⭐</span><span><strong data-n="4.9" data-s="★">4.9★</strong>Google Rating</span></div></div></div>
 
       <section><div className="w"><div className="head rv"><span className="eyebrow">Why Code Regime</span><h2>Why Hire <span>Our Developers?</span></h2></div>

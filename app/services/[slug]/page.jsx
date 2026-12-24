@@ -14,7 +14,7 @@ export async function generateMetadata({ params }) {
     title: service.title,
     description: service.description,
     alternates: { canonical: `/services/${slug}` },
-    openGraph: { title: service.title, description: service.description, url: `/services/${slug}` },
+    openGraph: { title: service.title, description: service.description, url: `/services/${slug}`, images: [{ url: "https://www.coderegimetechnologies.com/images/color-logo.png", alt: "Code Regime Technologies Logo" }] },
   };
 }
 

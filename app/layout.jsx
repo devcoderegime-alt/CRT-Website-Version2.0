@@ -75,11 +75,39 @@ export const viewport = {
 // Applies the saved (or system) theme before first paint to avoid a flash.
 const themeScript = `(function(){var t;try{t=localStorage.getItem("crt")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)})()`;
 
+const SITE_SCHEMA = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://www.coderegimetechnologies.com/#organization",
+    name: "Code Regime Technologies",
+    url: "https://www.coderegimetechnologies.com/",
+    logo: "https://www.coderegimetechnologies.com/images/color-logo.png",
+    email: "sales@coderegimetechnologies.com",
+    telephone: "+91-80722-18602",
+    address: { "@type": "PostalAddress", addressLocality: "Madurai", addressRegion: "Tamil Nadu", addressCountry: "IN" },
+    contactPoint: [{ "@type": "ContactPoint", telephone: "+91-80722-18602", contactType: "sales", email: "sales@coderegimetechnologies.com", areaServed: "Worldwide", availableLanguage: "English" }],
+    description: "Code Regime Technologies builds custom web and mobile apps and ready-to-launch clone scripts for businesses worldwide.",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://www.coderegimetechnologies.com/#website",
+    url: "https://www.coderegimetechnologies.com/",
+    name: "Code Regime Technologies",
+    publisher: { "@id": "https://www.coderegimetechnologies.com/#organization" },
+    inLanguage: "en",
+  },
+];
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${sora.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        {SITE_SCHEMA.map((item, i) => (
+          <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(item) }} />
+        ))}
       </head>
       <body>
         <Script id="gtm" strategy="afterInteractive">{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-W396DGWQ');`}</Script>

@@ -251,3 +251,19 @@
 .site-header .di small { color: #2b3559 !important; }
 [data-theme="dark"] .site-header .di b, :root:not([data-theme="light"]) .site-header .di b { color: #ffffff !important; }
 [data-theme="dark"] .site-header .di small, :root:not([data-theme="light"]) .site-header .di small { color: #d6dcf2 !important; }
+
+/* Services and Products submenu: premium scrolling. Slim themed scrollbar, soft edge fades, smooth scroll. */
+.site-header .dd {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(66, 133, 244, 0.55) transparent;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14px, #000 calc(100% - 18px), transparent 100%);
+          mask-image: linear-gradient(to bottom, transparent 0, #000 14px, #000 calc(100% - 18px), transparent 100%);
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+.site-header .dd::-webkit-scrollbar { width: 6px; }
+.site-header .dd::-webkit-scrollbar-track { background: transparent; margin: 14px 0; }
+.site-header .dd::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #4285f4, #34a853); border-radius: 999px; }
+.site-header .dd::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, #2c6fe0, #2a8f47); }

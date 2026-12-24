@@ -14,7 +14,7 @@ export async function generateMetadata({ params }) {
     title: product.title,
     description: product.description,
     alternates: { canonical: `/products/${slug}` },
-    openGraph: { title: product.title, description: product.description, url: `/products/${slug}` },
+    openGraph: { title: product.title, description: product.description, url: `/products/${slug}`, images: [{ url: "https://www.coderegimetechnologies.com/images/color-logo.png", alt: "Code Regime Technologies Logo" }] },
   };
 }
 
